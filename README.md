@@ -4,7 +4,7 @@
 **Student ID:** 22445044  
 **Course:** DCIT 201  
 
-**GitHub Repository:** [Insert your repository link]
+**GitHub Repository:** [(https://github.com/iamgan7-spec/dcit201-assignment2-php-22445044.git)]
 
 ---
 
@@ -49,7 +49,7 @@ MATH 223: B+
 PHYS 241: C+
 ```
 
-### In Your README
+### README
 
 **Difference between private and readonly**
 
@@ -91,7 +91,7 @@ Is SmartPhone a Product? bool(true)
 SmartPhone parent class: ElectronicItem
 ```
 
-### In Your README
+### README
 
 **Why can SmartPhone use `$this->name` but not `$this->sku`?**
 
@@ -139,7 +139,7 @@ Testing invalid phone number:
 Rejected: Phone number must be 10 digits and start with 0.
 ```
 
-### In Your README
+### README
 
 **How does checkout() give different results without changing its code?**
 
@@ -205,7 +205,7 @@ Cannot instantiate ReportExporter: Cannot instantiate abstract class ReportExpor
 
 The two generated files are saved in the `output` folder as `student_scores.csv` and `student_scores.md`.
 
-### In Your README
+### README
 
 **Why is export() final while formatHeader() and formatRow() are abstract?**
 
